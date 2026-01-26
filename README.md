@@ -3,7 +3,7 @@
 ## Hi 👋, I'm Suleman Khan!
 
 # 💫 About Me:
-A Passionate Coder and Developer!<br>
+# A Passionate Coder and Developer!<br>
 📚 I am pursuing a Bachelor's in Data Science.<br><br>
 👯 I’ve worked on Python, JavaScript, Django, Flask, LangChain, RAG, Langraph, and the list goes on.<br>
 I have also worked with many databases including Mongo, MySQL, Microsoft SQL and many more<br><br>
